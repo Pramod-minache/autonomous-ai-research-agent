@@ -1,0 +1,19 @@
+
+AUTONOMOUS AI RESEARCH AGENT
+SAMPLE RUN 2: FAILURE RECOVERY
+
+Test: Deliberately induced web search timeout
+
+Attempt 1:
+Error: Simulated web search timeout for testing recovery.
+
+Recovery:
+Trying another search query...
+
+Attempt 2:
+Successfully found 5 results.
+
+RECOVERY SUCCESS:
+Search succeeded after a previous failed attempt.
+
+Final status: PASSED

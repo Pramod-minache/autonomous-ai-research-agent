@@ -1,0 +1,76 @@
+{
+    "goal": "**Research Goal:**",
+    "generated_at": "2026-12-01T13:50:34.925905",
+    "execution_plan": {
+        "goal": "Research Goal:",
+        "steps": [
+            {
+                "id": 1,
+                "task": "Define a clear, focused research question or hypothesis.",
+                "tool": "analysis",
+                "expected_output": "A concise research question or hypothesis statement.",
+                "expression": ""
+            },
+            {
+                "id": 2,
+                "task": "Conduct a comprehensive literature review to identify current knowledge and gaps as of 2026-12-01.",
+                "tool": "web_search",
+                "expected_output": "A summary of recent studies, key findings, and identified research gaps.",
+                "expression": ""
+            },
+            {
+                "id": 3,
+                "task": "Design the research methodology, including data sources, sampling, and analysis plan.",
+                "tool": "analysis",
+                "expected_output": "A detailed methodology plan.",
+                "expression": ""
+            },
+            {
+                "id": 4,
+                "task": "Collect and organize the required data.",
+                "tool": "analysis",
+                "expected_output": "A dataset ready for analysis.",
+                "expression": ""
+            },
+            {
+                "id": 5,
+                "task": "Analyze the data and interpret results to answer the research question.",
+                "tool": "analysis",
+                "expected_output": "A report of findings, conclusions, and recommendations.",
+                "expression": ""
+            }
+        ]
+    },
+    "execution_results": [
+        {
+            "step": 1,
+            "task": "Define a clear, focused research question or hypothesis.",
+            "tool": "analysis",
+            "output": "Analysis skipped: no verified web research results were retrieved."
+        },
+        {
+            "step": 2,
+            "task": "Conduct a comprehensive literature review to identify current knowledge and gaps as of 2026-12-01.",
+            "tool": "web_search",
+            "output": "Error: 'ErrorHandler' object has no attribute 'execute_with_retry'"
+        },
+        {
+            "step": 3,
+            "task": "Design the research methodology, including data sources, sampling, and analysis plan.",
+            "tool": "analysis",
+            "output": "Analysis skipped: no verified web research results were retrieved."
+        },
+        {
+            "step": 4,
+            "task": "Collect and organize the required data.",
+            "tool": "analysis",
+            "output": "Analysis skipped: no verified web research results were retrieved."
+        },
+        {
+            "step": 5,
+            "task": "Analyze the data and interpret results to answer the research question.",
+            "tool": "analysis",
+            "output": "Analysis skipped: no verified web research results were retrieved."
+        }
+    ]
+}
